@@ -1,4 +1,4 @@
-import {act, useReducer,useState} from 'react';
+import { useReducer,useState} from 'react';
 function reducer(state,action){
 if(action.type==="Add"){
 return [...state,{

@@ -1,40 +1,94 @@
 {
-  "users": [
+  "products": [
     {
-      "id": "1",
-      "name": "Amina",
-      "age": 25,
-      "email": "amina@example.com"
+      "name": "Premium Abaya",
+      "price": 3500,
+      "stock": 20,
+      "id": "1"
     },
     {
-      "name": "aleena",
-      "age": 24,
-      "email": "aleena@gmail.com",
-      "id": "2"
+      "id": "2",
+      "name": "Dress",
+      "price": 1800,
+      "stock": 5
     },
     {
       "id": "3",
-      "name": "Maya",
-      "age": 23,
-      "email": "maya@example.com"
+      "name": "Skirt",
+      "price": 1200,
+      "stock": 0
     },
     {
-"id": "4",
-      "name": "Riya",
-      "age": 22,
-      "email": "riya@example.com"
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "gCBWf3E51hQ"
     },
     {
-      "name": "Hani",
-      "age": 21,
-      "email": "hanikp@gmail.com",
-      "id": "7oWQcBmXDAM"
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "5Jq2frHHcGc"
     },
     {
-      "name": "Fida",
-      "age": 21,
-      "email": "SSWKHJQ",
-      "id": "v3TIA7bqibg"
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "wCZ4cfXKx4Y"
+    },
+    {
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "YXZ1L6OIuKU"
+    },
+    {
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "a9g20OUHLTM"
+    },
+    {
+      "name": "Hijab",
+      "price": 800,
+      "stock": 15,
+      "id": "IBWxH10AZNs"
+    },
+    {
+      "name": "Abaya",
+      "price": 3000,
+      "stoct": 15,
+      "id": "0FjeicpEgFw"
+    },
+    {
+      "name": "Abaya",
+      "price": 3000,
+      "stoct": 15,
+      "id": "dU5Yu-f3Byk"
+    },
+    {
+      "name": "Abaya",
+      "price": 3000,
+      "stoct": 15,
+      "id": "kogz-4zbvCg"
+    },
+    {
+      "name": "Abaya",
+      "price": 3000,
+      "stoct": 15,
+      "id": "xR37hL-5XIA"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Aisha",
+      "email": "aisha@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Sara",
+      "email": "sara@gmail.com"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
