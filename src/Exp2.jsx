@@ -18,3 +18,9 @@
 // }
 // export default App
 
+import { useState } from "react";
+function App(){
+  const [count,setCount]=useState(0);
+  const [number,setNumber]=useState()
+}
+export default App
