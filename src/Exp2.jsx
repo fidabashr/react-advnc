@@ -229,8 +229,32 @@
 // }
 // export default App
 
-import { useRef } from "react";
-function App(){
+// import { useState,useEffect } from "react";
+// function App(){
+//   const [count,setCount]=useState(0)
+//   const [running,setRunning]=useState(null)
+// useEffect(()=>{
+// if(!running){
+//   return
+// }
+// setInterval(()=>{
+// setCount(count+1)
+// },300)
+// },[count])
+// function start(){
+//   setRunning(true)
+// }
+// function stop(){
+//    setRunning(false)
+// }
+// return(
+//   <>
+//   <h1>{count}</h1>
+//   <button onClick={start}>Start</button>
+//   <button onClick={stop}>Stop</button>
+//   </>
+// )
+// }
+// export default App
 
-}
-export default App
+
